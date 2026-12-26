@@ -35,4 +35,6 @@ Review the [instructions](skills/exchange-business-metrics/SKILL.md) before inst
 
 Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
 
-[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
+[All skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
+
+[Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.

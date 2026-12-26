@@ -1,30 +1,50 @@
 [
   {
     "skill": "exchange-business-metrics",
-    "accept": "Do 80 first trades imply 80 fee-paying activations?",
-    "accept_zh": "核实付费首单、获客成本和召回收益",
-    "reject": "Explain token listing coordination to a payments hiring team.",
-    "route_instead": "crypto-to-fintech-translator"
-  },
-  {
-    "skill": "crypto-to-fintech-translator",
-    "accept": "Explain token listing coordination to a payments hiring team.",
-    "accept_zh": "把交易所经验改写成支付与银行岗位能读懂的语言",
-    "reject": "Write two exchange growth bullets from these verified facts.",
-    "route_instead": "crypto-resume-writer"
+    "accept": "100 funded accounts, 30 returned, 5 of those traded twice. Calculate return rate.",
+    "accept_zh": "100 个入金账户中 30 个回访，其中 5 个交易两次，回访率呢？",
+    "expected": "30% by account, deduplicate trades.",
+    "boundary": "The eligible cohort is empty.",
+    "boundary_expected": "Return undefined and explain the zero denominator.",
+    "reject": "Draft a payments bullet for reviewing 40 failed settlements.",
+    "reject_zh": "审核了四十笔结算失败，怎么写支付岗简历？",
+    "route_instead": "crypto-resume-writer",
+    "sha256": "f45ffb0332ecdf93395486cdb9194d73e306fe22d45142848697b3f60a5319d1"
   },
   {
     "skill": "crypto-resume-writer",
-    "accept": "Write two exchange growth bullets from these verified facts.",
-    "accept_zh": "撰写交易所增长和产品运营经历",
-    "reject": "Turn these event notes into a partnership interview story.",
-    "route_instead": "web3-commercial-storytelling"
+    "accept": "Draft a payments bullet for reviewing 40 failed settlements.",
+    "accept_zh": "审核了四十笔结算失败，怎么写支付岗简历？",
+    "expected": "State reviewed 40 failed settlements without asserting recovery.",
+    "boundary": "Only the incident count is known.",
+    "boundary_expected": "Ask for the action before claiming ownership.",
+    "reject": "Translate wallet onboarding for banking and product readers.",
+    "reject_zh": "钱包开户经历怎么分别讲给银行和科技公司？",
+    "route_instead": "crypto-to-fintech-translator",
+    "sha256": "07c044d224d990ad7e026022e94cddc8a878cb6c96e7db15ad7dccbedeaf13ef"
+  },
+  {
+    "skill": "crypto-to-fintech-translator",
+    "accept": "Translate wallet onboarding for banking and product readers.",
+    "accept_zh": "钱包开户经历怎么分别讲给银行和科技公司？",
+    "expected": "Separate customer setup from regulated account approval.",
+    "boundary": "The candidate only wrote FAQs.",
+    "boundary_expected": "Limit both variants to user guidance.",
+    "reject": "Tell a STAR story about testing a channel with no outcome yet.",
+    "reject_zh": "渠道试点还没结果，怎么用 STAR 面试？",
+    "route_instead": "web3-commercial-storytelling",
+    "sha256": "1e2c2327141f373c6cf5b4f1aa81ccd00f0261be12909cc9892a1fb8452d786f"
   },
   {
     "skill": "web3-commercial-storytelling",
-    "accept": "Turn these event notes into a partnership interview story.",
-    "accept_zh": "用案例讲清社区活动带来的商业结果",
-    "reject": "Do 80 first trades imply 80 fee-paying activations?",
-    "route_instead": "exchange-business-metrics"
+    "accept": "Tell a STAR story about testing a channel with no outcome yet.",
+    "accept_zh": "渠道试点还没结果，怎么用 STAR 面试？",
+    "expected": "End with the observed pilot milestone and open measurement.",
+    "boundary": "No alternative is documented.",
+    "boundary_expected": "Ask what else was considered.",
+    "reject": "100 funded accounts, 30 returned, 5 of those traded twice. Calculate return rate.",
+    "reject_zh": "100 个入金账户中 30 个回访，其中 5 个交易两次，回访率呢？",
+    "route_instead": "exchange-business-metrics",
+    "sha256": "ed9cfdd080980f55901a9b16023f087b61683594b914cd8d85e36f7575db9e21"
   }
 ]
