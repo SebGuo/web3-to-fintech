@@ -31,6 +31,14 @@ Review the [instructions](skills/exchange-business-metrics/SKILL.md) before inst
 | [crypto-resume-writer](skills/crypto-resume-writer/SKILL.md) | Write two exchange growth bullets from these verified facts. |
 | [web3-commercial-storytelling](skills/web3-commercial-storytelling/SKILL.md) | Turn these event notes into a partnership interview story. |
 
+## Optional workflow for repeat use
+
+Use the free skills to define a payer. The paid calculator turns a channel CSV into blended acquisition costs, including spend on channels with zero payers.
+
+[Reconcile paid activation and cost per payer by channel · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=web3tofintech)
+
+I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+
 ## Verify your copy
 
 Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
