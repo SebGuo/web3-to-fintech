@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
 
+Four Web3 career skills for translating exchange operations, customer acquisition metrics and partnership results into fintech applications.
+
+By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#web3-to-fintech) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > Of 200 sign-ups, 80 made a first trade, including 20 who traded for free. Can I claim 40% paid activation?
 
 **40% made a first trade. If the remaining 60 paid fees, 30% of sign-ups made a fee-paying first trade.**

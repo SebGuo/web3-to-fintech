@@ -4,6 +4,10 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
 
+四项 Web3 求职技能，帮助你向金融科技团队解释交易所运营、获客指标与合作成果。
+
+[Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#web3-to-fintech) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
+
 > 200 人注册，80 人首次交易，其中 20 人免手续费。付费激活率能写 40% 吗？
 
 **首单率为 40%。若其余 60 人均支付手续费，按注册人数计算的付费首单率为 30%。**
