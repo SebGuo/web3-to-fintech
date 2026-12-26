@@ -1,0 +1,22 @@
+# Sebastian Guo | Agent skills
+
+> Public, evidence-led workflows. Each skill has one canonical collection. The bundle mirrors these skills. Do not count the copies twice.
+
+## Guides
+
+- [Portfolio](https://sebguo.github.io/agent-skills/)
+- [Trend dashboard](https://sebguo.github.io/agent-skills/trends/)
+- [Machine-readable catalogue](https://raw.githubusercontent.com/SebGuo/fintech-agent-skills/main/collections.json)
+- [English](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.md)
+- [zh-CN](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.zh-CN.md)
+- [es](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.es.md)
+- [ja](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ja.md)
+- [ko](https://github.com/SebGuo/fintech-agent-skills/blob/main/README.ko.md)
+
+## Web3 to Fintech
+
+- [Examples](https://github.com/SebGuo/web3-to-fintech/blob/main/EXAMPLES.md)
+- [exchange-business-metrics](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/exchange-business-metrics/SKILL.md): Audit exchange growth metrics in CVs and trading cases. Use for first trades, fee eligibility, CAC, return on investment, reactivation or shared cohorts.
+- [crypto-resume-writer](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/crypto-resume-writer/SKILL.md): Write evidence-led CV copy for crypto exchange careers. Use for exchange operations, listings, growth, lifecycle marketing and blockchain product roles.
+- [crypto-to-fintech-translator](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/crypto-to-fintech-translator/SKILL.md): Translate crypto experience for fintech hiring teams. Use for mainstream payments, banking, product and Strategy & Operations CVs, including Revolut.
+- [web3-commercial-storytelling](https://raw.githubusercontent.com/SebGuo/web3-to-fintech/main/skills/web3-commercial-storytelling/SKILL.md): Turn Web3 community and partnership work into CV stories. Use for creator campaigns, events, customer activation and commercial interviews.
