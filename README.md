@@ -4,6 +4,11 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[Try the free example](EXAMPLES.md)**  
+> Calculate cost per paying user across channels  
+> **[View Exchange Business Analytics Pro · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_0)**
+
 Four Web3 career skills for translating exchange operations, customer acquisition metrics and partnership results into fintech applications.
 
 By [Sebastian Guo](https://sebguo.github.io/profile/) · [Skill guide](https://sebguo.github.io/agent-skills/#web3-to-fintech) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
@@ -31,13 +36,7 @@ Review the [instructions](skills/exchange-business-metrics/SKILL.md) before inst
 | [crypto-resume-writer](skills/crypto-resume-writer/SKILL.md) | Write two exchange growth bullets from these verified facts. |
 | [web3-commercial-storytelling](skills/web3-commercial-storytelling/SKILL.md) | Turn these event notes into a partnership interview story. |
 
-## Optional workflow for repeat use
-
-Use the free skills to define a payer. The paid calculator turns a channel CSV into blended acquisition costs, including spend on channels with zero payers.
-
-[Reconcile paid activation and cost per payer by channel · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=web3tofintech)
-
-I may earn a commission if you sign up through a skill link and make a qualifying purchase.
+**[Calculate cost per paying user across channels · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Verify your copy
 
