@@ -21,3 +21,8 @@ Keep the denominator and fee rule visible. Translate exchange experience for pay
 Open [the test cases](tests/routes.json). Run each English and Chinese positive prompt in a clean session and record which skill was chosen. For the negative prompt, expect the skill named in `route_instead`. Record a miss if the original skill takes over. Keep skipped trials separate from failures.
 
 [Back to the guide](README.md) · [中文指南](README.zh-CN.md)
+
+> [!TIP]
+> **Need to repeat this with your own data?**  
+> Calculate cost per paying user across channels  
+> **[View Exchange Business Analytics Pro · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_example_end)**
