@@ -1,0 +1,34 @@
+# Web3 to Fintech
+
+**80 人交易，有多少人真正付了手续费？**
+
+[English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
+
+> 200 人注册，80 人首次交易，其中 20 人免手续费。付费激活率能写 40% 吗？
+
+**首单率为 40%。若其余 60 人均支付手续费，按注册人数计算的付费首单率为 30%。**
+
+说清分母和手续费规则。向支付行业解释交易所经验时，保留真实业务场景。
+
+## 先试一项
+
+```sh
+npx skills add SebGuo/web3-to-fintech --skill exchange-business-metrics
+```
+
+安装前请阅读[技能指令](skills/exchange-business-metrics/SKILL.md)。上方命令使用 [Skills CLI](https://github.com/vercel-labs/skills)。也可以将对应文件夹复制到项目的 `.agents/skills/` 或 `.claude/skills/` 目录，在新会话中用虚构数据试跑上面的例子。
+
+## 按任务选择
+
+| 技能 | 请求示例 |
+|---|---|
+| [exchange-business-metrics](skills/exchange-business-metrics/SKILL.md) | 核实付费首单、获客成本和召回收益 |
+| [crypto-to-fintech-translator](skills/crypto-to-fintech-translator/SKILL.md) | 把交易所经验改写成支付与银行岗位能读懂的语言 |
+| [crypto-resume-writer](skills/crypto-resume-writer/SKILL.md) | 撰写交易所增长和产品运营经历 |
+| [web3-commercial-storytelling](skills/web3-commercial-storytelling/SKILL.md) | 用案例讲清社区活动带来的商业结果 |
+
+## 本地检查
+
+使用 Python 3.9 或以上版本运行 `python3 tests/check.py`，离线检查文件、链接和[测试用例](tests/routes.json)。实际模型表现需用[示例](EXAMPLES.md)另行测试。
+
+[全部 16 项技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)

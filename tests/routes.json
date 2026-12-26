@@ -1,0 +1,30 @@
+[
+  {
+    "skill": "exchange-business-metrics",
+    "accept": "Do 80 first trades imply 80 fee-paying activations?",
+    "accept_zh": "核实付费首单、获客成本和召回收益",
+    "reject": "Explain token listing coordination to a payments hiring team.",
+    "route_instead": "crypto-to-fintech-translator"
+  },
+  {
+    "skill": "crypto-to-fintech-translator",
+    "accept": "Explain token listing coordination to a payments hiring team.",
+    "accept_zh": "把交易所经验改写成支付与银行岗位能读懂的语言",
+    "reject": "Write two exchange growth bullets from these verified facts.",
+    "route_instead": "crypto-resume-writer"
+  },
+  {
+    "skill": "crypto-resume-writer",
+    "accept": "Write two exchange growth bullets from these verified facts.",
+    "accept_zh": "撰写交易所增长和产品运营经历",
+    "reject": "Turn these event notes into a partnership interview story.",
+    "route_instead": "web3-commercial-storytelling"
+  },
+  {
+    "skill": "web3-commercial-storytelling",
+    "accept": "Turn these event notes into a partnership interview story.",
+    "accept_zh": "用案例讲清社区活动带来的商业结果",
+    "reject": "Do 80 first trades imply 80 fee-paying activations?",
+    "route_instead": "exchange-business-metrics"
+  }
+]

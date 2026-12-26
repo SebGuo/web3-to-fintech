@@ -1,2 +1,34 @@
-# web3-to-fintech
-Turn crypto exchange work into fintech CV bullets. Four agent skills for Web3 careers, paid activation and growth metrics.
+# Web3 to Fintech
+
+**80 people traded. How many paid?**
+
+[简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
+
+> Of 200 sign-ups, 80 made a first trade, including 20 who traded for free. Can I claim 40% paid activation?
+
+**40% made a first trade. If the remaining 60 paid fees, 30% of sign-ups made a fee-paying first trade.**
+
+Keep the denominator and fee rule visible. Translate exchange experience for payments roles while preserving what the product actually did.
+
+## Try one skill
+
+```sh
+npx skills add SebGuo/web3-to-fintech --skill exchange-business-metrics
+```
+
+Review the [instructions](skills/exchange-business-metrics/SKILL.md) before installing. The command uses the [Skills CLI](https://github.com/vercel-labs/skills). To try it manually, copy the selected folder to your project’s `.agents/skills/` or `.claude/skills/` directory. Start a new session and try the example above with fictional data.
+
+## Choose by task
+
+| Skill | Example request |
+|---|---|
+| [exchange-business-metrics](skills/exchange-business-metrics/SKILL.md) | Do 80 first trades imply 80 fee-paying activations? |
+| [crypto-to-fintech-translator](skills/crypto-to-fintech-translator/SKILL.md) | Explain token listing coordination to a payments hiring team. |
+| [crypto-resume-writer](skills/crypto-resume-writer/SKILL.md) | Write two exchange growth bullets from these verified facts. |
+| [web3-commercial-storytelling](skills/web3-commercial-storytelling/SKILL.md) | Turn these event notes into a partnership interview story. |
+
+## Verify your copy
+
+Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test cases](tests/routes.json) offline. Test model behaviour separately using the [examples](EXAMPLES.md).
+
+[All 16 skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
