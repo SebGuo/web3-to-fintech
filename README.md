@@ -4,6 +4,10 @@
 
 [简体中文](README.zh-CN.md) · [Worked examples](EXAMPLES.md) · [Download ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
 
+<a href="https://sebguo.github.io/agent-skills/media/exchange-analytics-pro.mp4"><img width="64" height="64" src="https://sebguo.github.io/agent-skills/media/icons/exchange-analytics-pro.png" alt="Exchange Business Analytics Pro" title="Exchange Business Analytics Pro"></a>
+
+**[Watch 30s demos ↗](https://sebguo.github.io/agent-skills/#demo-exchange-analytics-pro)**
+
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Calculate cost per paying user across channels  
