@@ -4,6 +4,11 @@
 
 [English](README.md) · [示例](EXAMPLES.md) · [下载 ZIP](https://github.com/SebGuo/web3-to-fintech/archive/refs/heads/main.zip)
 
+> [!TIP]
+> **[免费查看案例](EXAMPLES.md)**  
+> 跨渠道计算付费用户获取成本  
+> **[查看 Exchange Business Analytics Pro · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_1)**
+
 四项 Web3 求职技能，帮助你向金融科技团队解释交易所运营、获客指标与合作成果。
 
 [Sebastian Guo](https://sebguo.github.io/zh/) 编写 · [技能目录与示例](https://sebguo.github.io/agent-skills/#web3-to-fintech) · [LinkedIn](https://www.linkedin.com/in/sebastian-guo/)
