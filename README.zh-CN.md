@@ -11,7 +11,7 @@
 > [!TIP]
 > **[免费查看案例](EXAMPLES.md)**  
 > 跨渠道计算付费用户获取成本  
-> **[查看 Exchange Business Analytics Pro · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_1)**
+> **[查看 Exchange Business Analytics Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=gh_web_zh_exchange1)**
 
 四项 Web3 求职技能，帮助你向金融科技团队解释交易所运营、获客指标与合作成果。
 
@@ -47,3 +47,5 @@ npx skills add SebGuo/web3-to-fintech --skill exchange-business-metrics
 [全部技能](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [配对评测说明](tests/USAGE.md) · 含中英文测试、边界案例及版本校验。
+
+我销售这些工具，通过推广链接完成符合条件的购买时，我可能获得佣金。
