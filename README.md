@@ -11,7 +11,7 @@
 > [!TIP]
 > **[Try the free example](EXAMPLES.md)**  
 > Calculate cost per paying user across channels  
-> **[View Exchange Business Analytics Pro · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_0)**
+> **[View Exchange Business Analytics Pro · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=gh_web_en_exchange1)**
 
 Four Web3 career skills for translating exchange operations, customer acquisition metrics and partnership results into fintech applications.
 
@@ -40,7 +40,7 @@ Review the [instructions](skills/exchange-business-metrics/SKILL.md) before inst
 | [crypto-resume-writer](skills/crypto-resume-writer/SKILL.md) | Write two exchange growth bullets from these verified facts. |
 | [web3-commercial-storytelling](skills/web3-commercial-storytelling/SKILL.md) | Turn these event notes into a partnership interview story. |
 
-**[Calculate cost per paying user across channels · $19.99](https://www.agensi.io/skills/exchange-business-analytics-pro?utm_source=gh_web3tofintech_0_example)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
+**[Calculate cost per paying user across channels · $19.99](https://www.agensi.io/r/SEBASTIANXYGUO?to=/skills/exchange-business-analytics-pro&utm_source=gh_web_en_exchange2)** · [Compare all Pro tools](https://sebguo.github.io/agent-skills/#pro)
 
 ## Verify your copy
 
@@ -49,3 +49,5 @@ Run `python3 tests/check.py` with Python 3.9+ to check files, links and [test ca
 [All skills](https://github.com/SebGuo/fintech-agent-skills) · [Resume Receipts](https://github.com/SebGuo/resume-receipts) · [Portfolio Preflight](https://github.com/SebGuo/portfolio-preflight) · [Skill Stress Test](https://github.com/SebGuo/skill-stress-test)
 
 [Paired evaluation guide](tests/USAGE.md) · Includes bilingual prompts, boundary cases and release checksums.
+
+I sell these tools and may earn a commission on qualifying purchases through my Agensi links.
